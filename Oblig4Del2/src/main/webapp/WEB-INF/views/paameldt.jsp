@@ -1,0 +1,20 @@
+<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="css/simple.css">
+<title>Påmeldingsbekreftelse</title>
+</head>
+<body>
+	<h2>Påmeldingsbekreftelse</h2>
+	<p>Påmeldingen er mottatt for</p>
+	<p>
+		${fornavn}<br>
+		${etternavn}<br>
+		${mobil}<br>
+		${kjonn}<br>
+	</p>
+	<a href="${pageContext.request.contextPath}/paamelding">Tilbake til påmelding</a>
+</body>
+</html>
